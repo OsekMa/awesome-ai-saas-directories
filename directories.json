@@ -10,6 +10,26 @@
     "notes": "Curated AI tools directory with 24-72h free review, built-in item traffic analytics, guide mentions (GEO & AI visibility), and instant Pro listing."
   },
   {
+    "name": "DTCify",
+    "url": "https://dtcify.com",
+    "submit_url": "https://dtcify.com/submit",
+    "category": "DTC & Ecommerce Directory",
+    "submission_type": "Free / Paid",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Curated directory for discovering direct-to-consumer (DTC) brands, ecommerce tools, and growth resources."
+  },
+  {
+    "name": "Greatooly",
+    "url": "https://greatooly.com",
+    "submit_url": "https://greatooly.com/submit",
+    "category": "App Directory",
+    "submission_type": "Free / Paid",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Everyday apps directory comparing features, pricing, platforms, and alternatives across iOS, Android, and the web."
+  },
+  {
     "name": "There's An AI For That",
     "url": "https://theresanaiforthat.com",
     "submit_url": "https://theresanaiforthat.com/submit/",

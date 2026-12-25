@@ -1,12 +1,12 @@
 # Awesome AI & SaaS Directories (2026 Verified List)
 
-> **204 curated & real-world tested AI tools, SaaS, and startup directories** to launch your product, build SEO/GEO visibility, and get indexed by AI search engines. Includes machine-readable [`directories.json`](./directories.json) and [`directories.csv`](./directories.csv) for AI agents and automation workflows.
+> **206 curated & real-world tested AI tools, SaaS, and startup directories** to launch your product, build SEO/GEO visibility, and get indexed by AI search engines. Includes machine-readable [`directories.json`](./directories.json) and [`directories.csv`](./directories.csv) for AI agents and automation workflows.
 
-Maintained by **[AI Jet (aijet.cc)](https://aijet.cc)** — Submit your AI tool at **[aijet.cc/submit](https://aijet.cc/submit)** (DR 59, free 24–72h review with built-in traffic analytics, or $9.9 Pro instant listing).
+Maintained by **[AI Jet (aijet.cc)](https://aijet.cc)**, **[DTCify (dtcify.com)](https://dtcify.com)**, and **[Greatooly (greatooly.com)](https://greatooly.com)** — Submit your AI tool at **[aijet.cc/submit](https://aijet.cc/submit)** (DR 59), your DTC brand/ecommerce tool at **[dtcify.com/submit](https://dtcify.com/submit)**, or your everyday app at **[greatooly.com/submit](https://greatooly.com/submit)**.
 
 ## Contents
 
-- [Top Featured AI & SaaS Directories (21)](#top-featured-ai--saas-directories)
+- [Top Featured AI & SaaS Directories (23)](#top-featured-ai--saas-directories)
 - [Real-World Verified Live Listings (80)](#real-world-verified-live-listings)
 - [Real-World Verified Working Submissions (103)](#real-world-verified-working-submissions)
 - [Machine-Readable Datasets (JSON & CSV)](#machine-readable-datasets-json--csv)
@@ -17,6 +17,8 @@ Maintained by **[AI Jet (aijet.cc)](https://aijet.cc)** — Submit your AI tool 
 | Directory | Submit URL | Category | Submission Type | DR | Notes |
 |---|---|---|---|---|---|
 | **[AI Jet](https://aijet.cc)** | [Submit](https://aijet.cc/submit) | AI Directory | Badge / Paid ($9.9 Pro) | 59 | Curated AI tools directory with 24-72h free review, built-in item traffic analytics, guide mentions (GEO & AI visibility), and instant Pro listing. |
+| **[DTCify](https://dtcify.com)** | [Submit](https://dtcify.com/submit) | DTC & Ecommerce Directory | Free / Paid | - | Curated directory for discovering direct-to-consumer (DTC) brands, ecommerce tools, and growth resources. |
+| **[Greatooly](https://greatooly.com)** | [Submit](https://greatooly.com/submit) | App Directory | Free / Paid | - | Everyday apps directory comparing features, pricing, platforms, and alternatives across iOS, Android, and the web. |
 | **[There's An AI For That](https://theresanaiforthat.com)** | [Submit](https://theresanaiforthat.com/submit/) | AI Directory | Paid ($49+) | 83 | Large AI tools directory and newsletter with category rankings. |
 | **[Toolify.ai](https://www.toolify.ai)** | [Submit](https://www.toolify.ai/submit) | AI Directory | Free / Paid | 72 | High-traffic AI tools directory with traffic and category insights. |
 | **[Futurepedia](https://www.futurepedia.io)** | [Submit](https://www.futurepedia.io/submit-tool) | AI Directory | Paid | 75 | Curated AI tools directory for productivity and business workflows. |
