@@ -1,0 +1,2042 @@
+[
+  {
+    "name": "AI Jet",
+    "url": "https://aijet.cc",
+    "submit_url": "https://aijet.cc/submit",
+    "category": "AI Directory",
+    "submission_type": "Badge / Paid ($9.9 Pro)",
+    "dr": 59,
+    "status": "Verified Live",
+    "notes": "Curated AI tools directory with 24-72h free review, built-in item traffic analytics, guide mentions (GEO & AI visibility), and instant Pro listing."
+  },
+  {
+    "name": "There's An AI For That",
+    "url": "https://theresanaiforthat.com",
+    "submit_url": "https://theresanaiforthat.com/submit/",
+    "category": "AI Directory",
+    "submission_type": "Paid ($49+)",
+    "dr": 83,
+    "status": "Popular",
+    "notes": "Large AI tools directory and newsletter with category rankings."
+  },
+  {
+    "name": "Toolify.ai",
+    "url": "https://www.toolify.ai",
+    "submit_url": "https://www.toolify.ai/submit",
+    "category": "AI Directory",
+    "submission_type": "Free / Paid",
+    "dr": 72,
+    "status": "Popular",
+    "notes": "High-traffic AI tools directory with traffic and category insights."
+  },
+  {
+    "name": "Futurepedia",
+    "url": "https://www.futurepedia.io",
+    "submit_url": "https://www.futurepedia.io/submit-tool",
+    "category": "AI Directory",
+    "submission_type": "Paid",
+    "dr": 75,
+    "status": "Popular",
+    "notes": "Curated AI tools directory for productivity and business workflows."
+  },
+  {
+    "name": "Future Tools",
+    "url": "https://www.futuretools.io",
+    "submit_url": "https://www.futuretools.io/submit-a-tool",
+    "category": "AI Directory",
+    "submission_type": "Free",
+    "dr": 73,
+    "status": "Popular",
+    "notes": "Community-curated AI tools catalog with manual review."
+  },
+  {
+    "name": "TopAI.tools",
+    "url": "https://topai.tools",
+    "submit_url": "https://topai.tools/submit",
+    "category": "AI Directory",
+    "submission_type": "Paid",
+    "dr": 64,
+    "status": "Popular",
+    "notes": "AI tools search engine and directory."
+  },
+  {
+    "name": "AIxploria",
+    "url": "https://www.aixploria.com",
+    "submit_url": "https://www.aixploria.com/en/add-ai/",
+    "category": "AI Directory",
+    "submission_type": "Free / Paid",
+    "dr": 65,
+    "status": "Popular",
+    "notes": "Large categorized AI tools list and daily discoveries."
+  },
+  {
+    "name": "Easy With AI",
+    "url": "https://easywithai.com",
+    "submit_url": "https://easywithai.com/submit-tool/",
+    "category": "AI Directory",
+    "submission_type": "Paid / Free Edu",
+    "dr": 60,
+    "status": "Popular",
+    "notes": "Curated AI tools directory with detailed reviews."
+  },
+  {
+    "name": "ToolPilot",
+    "url": "https://www.toolpilot.ai",
+    "submit_url": "https://www.toolpilot.ai/pages/submit-your-ai-tool",
+    "category": "AI Directory",
+    "submission_type": "Badge / Paid",
+    "dr": 68,
+    "status": "Popular",
+    "notes": "AI tools discovery platform with badge-based free listing."
+  },
+  {
+    "name": "Dang.ai",
+    "url": "https://dang.ai",
+    "submit_url": "https://dang.ai/submit",
+    "category": "AI Directory",
+    "submission_type": "Badge / Paid",
+    "dr": 58,
+    "status": "Popular",
+    "notes": "AI tools directory offering free backlink route and paid featured options."
+  },
+  {
+    "name": "SaaS AI Tools",
+    "url": "https://saasaitools.com",
+    "submit_url": "https://saasaitools.com/submit/",
+    "category": "AI Directory",
+    "submission_type": "Free / Paid",
+    "dr": 57,
+    "status": "Popular",
+    "notes": "Directory focused on generative AI and SaaS products."
+  },
+  {
+    "name": "Supertools",
+    "url": "https://supertools.therundown.ai",
+    "submit_url": "https://www.therundown.ai/submit",
+    "category": "AI Directory",
+    "submission_type": "Free",
+    "dr": 70,
+    "status": "Popular",
+    "notes": "The Rundown AI's curated tool directory."
+  },
+  {
+    "name": "AlternativeTo",
+    "url": "https://alternativeto.net",
+    "submit_url": "https://alternativeto.net/manage-apps/add-application/",
+    "category": "Software Directory",
+    "submission_type": "Free",
+    "dr": 81,
+    "status": "Popular",
+    "notes": "Crowdsourced software and AI tool alternatives platform."
+  },
+  {
+    "name": "G2",
+    "url": "https://www.g2.com",
+    "submit_url": "https://sell.g2.com/create-a-profile",
+    "category": "Review Platform",
+    "submission_type": "Free",
+    "dr": 91,
+    "status": "Popular",
+    "notes": "Leading B2B software and AI reviews marketplace."
+  },
+  {
+    "name": "Capterra",
+    "url": "https://www.capterra.com",
+    "submit_url": "https://www.capterra.com/vendors/sign-up",
+    "category": "Review Platform",
+    "submission_type": "Free",
+    "dr": 92,
+    "status": "Popular",
+    "notes": "Major software comparison and user reviews platform."
+  },
+  {
+    "name": "BetaList",
+    "url": "https://betalist.com",
+    "submit_url": "https://betalist.com/submit",
+    "category": "Launch Platform",
+    "submission_type": "Free / Paid",
+    "dr": 75,
+    "status": "Popular",
+    "notes": "Early-stage startup and AI product launch community."
+  },
+  {
+    "name": "Uneed",
+    "url": "https://www.uneed.best",
+    "submit_url": "https://www.uneed.best/submit-a-tool",
+    "category": "Launch Platform",
+    "submission_type": "Free / Paid",
+    "dr": 64,
+    "status": "Popular",
+    "notes": "Daily tech and AI product launch board."
+  },
+  {
+    "name": "MicroLaunch",
+    "url": "https://microlaunch.net",
+    "submit_url": "https://microlaunch.net/submit",
+    "category": "Launch Platform",
+    "submission_type": "Free / Paid",
+    "dr": 55,
+    "status": "Popular",
+    "notes": "Indie maker and SaaS product launch platform."
+  },
+  {
+    "name": "OpenHunts",
+    "url": "https://openhunts.com",
+    "submit_url": "https://openhunts.com/submit",
+    "category": "Launch Platform",
+    "submission_type": "Free / Paid",
+    "dr": 48,
+    "status": "Popular",
+    "notes": "Open product launch board for startups and AI tools."
+  },
+  {
+    "name": "AI Tool Trek",
+    "url": "https://aitooltrek.com",
+    "submit_url": "https://aitooltrek.com/submit",
+    "category": "AI Directory",
+    "submission_type": "Free / Paid",
+    "dr": 54,
+    "status": "Popular",
+    "notes": "Curated list of AI tools and AI news."
+  },
+  {
+    "name": "Based Tools",
+    "url": "https://www.basedtools.ai",
+    "submit_url": "https://www.basedtools.ai/submit",
+    "category": "AI Directory",
+    "submission_type": "Free / Paid",
+    "dr": 46,
+    "status": "Popular",
+    "notes": "Curated AI tools directory for builders."
+  },
+  {
+    "name": "Acid Tools",
+    "url": "https://acidtools.com",
+    "submit_url": "https://acidtools.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Badge Required",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "App Networker",
+    "url": "https://appnetworker.com",
+    "submit_url": "https://appnetworker.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Badge Required",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Appa List",
+    "url": "https://appalist.com",
+    "submit_url": "https://appalist.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Badge Required",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Appsy Tools",
+    "url": "https://appsytools.com",
+    "submit_url": "https://appsytools.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Badge Required",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Best Tool Vault",
+    "url": "https://besttoolvault.com",
+    "submit_url": "https://besttoolvault.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Badge Required",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Direct2App",
+    "url": "https://direct2app.com",
+    "submit_url": "https://direct2app.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Badge Required",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "DomainRank",
+    "url": "https://domainrank.app",
+    "submit_url": "https://domainrank.app",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Badge Required",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Good AI Tools",
+    "url": "https://goodaitools.com",
+    "submit_url": "https://goodaitools.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Badge Required",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "LaunchBuff",
+    "url": "https://launchbuff.com",
+    "submit_url": "https://launchbuff.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Badge Required",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "LaunchStag",
+    "url": "https://launchstag.com",
+    "submit_url": "https://launchstag.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Badge Required",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "NewName.ai",
+    "url": "https://newname.ai",
+    "submit_url": "https://newname.ai",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Badge Required",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Product List Dir",
+    "url": "https://productlistdir.com",
+    "submit_url": "https://productlistdir.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Badge Required",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "SaaS Badge",
+    "url": "https://saasbadge.com",
+    "submit_url": "https://saasbadge.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Badge Required",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "SaaS Branch",
+    "url": "https://saasbranch.com",
+    "submit_url": "https://saasbranch.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Badge Required",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "SaaS Tools Dir",
+    "url": "https://saastoolsdir.com",
+    "submit_url": "https://saastoolsdir.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Badge Required",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Solver Tools",
+    "url": "https://solvertools.com",
+    "submit_url": "https://solvertools.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Badge Required",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Source Dir",
+    "url": "https://sourcedir.com",
+    "submit_url": "https://sourcedir.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Badge Required",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Stack Directory",
+    "url": "https://stackdirectory.com",
+    "submit_url": "https://stackdirectory.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Badge Required",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Submit AI Tools",
+    "url": "https://submitaitools.org",
+    "submit_url": "https://submitaitools.org",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Badge Required",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "That App Show",
+    "url": "https://thatappshow.com",
+    "submit_url": "https://thatappshow.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Badge Required",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "The App Tools",
+    "url": "https://theapptools.com",
+    "submit_url": "https://theapptools.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Badge Required",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "The Core Tools",
+    "url": "https://thecoretools.com",
+    "submit_url": "https://thecoretools.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Badge Required",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "The Key Tools",
+    "url": "https://thekeytools.com",
+    "submit_url": "https://thekeytools.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Badge Required",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "The Mega Tools",
+    "url": "https://themegatools.com",
+    "submit_url": "https://themegatools.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Badge Required",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Tool Journey",
+    "url": "https://tooljourney.com",
+    "submit_url": "https://tooljourney.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Badge Required",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Tool Signal",
+    "url": "https://toolsignal.com",
+    "submit_url": "https://toolsignal.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Badge Required",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Tools Under Radar",
+    "url": "https://toolsunderradar.com",
+    "submit_url": "https://toolsunderradar.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Badge Required",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "twelve.tools",
+    "url": "https://twelve.tools",
+    "submit_url": "https://twelve.tools",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Badge Required",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "VerifiedDR",
+    "url": "https://verifieddr.com",
+    "submit_url": "https://verifieddr.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Badge Required",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "We Like Tools",
+    "url": "https://weliketools.com",
+    "submit_url": "https://weliketools.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Badge Required",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "yo.directory",
+    "url": "https://yo.directory",
+    "submit_url": "https://yo.directory",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Badge Required",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "1Directory",
+    "url": "https://1directory.org",
+    "submit_url": "https://1directory.org",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Activdirectory",
+    "url": "https://activdirectory.net",
+    "submit_url": "https://activdirectory.net",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Add Page",
+    "url": "https://add-page.com",
+    "submit_url": "https://add-page.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Addgoodsites",
+    "url": "https://addgoodsites.com",
+    "submit_url": "https://addgoodsites.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Addirectory",
+    "url": "https://addirectory.org",
+    "submit_url": "https://addirectory.org",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "AddonBiz",
+    "url": "https://addonbiz.com",
+    "submit_url": "https://addonbiz.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Akonter",
+    "url": "https://akonter.com",
+    "submit_url": "https://akonter.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Alivelinks",
+    "url": "https://alivelinks.org",
+    "submit_url": "https://alivelinks.org",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Anoox",
+    "url": "https://anoox.com",
+    "submit_url": "https://anoox.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Aquarius Dir",
+    "url": "https://aquarius-dir.com",
+    "submit_url": "https://aquarius-dir.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Aweblist",
+    "url": "https://aweblist.org",
+    "submit_url": "https://aweblist.org",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Azure Directory",
+    "url": "https://azure-directory.com",
+    "submit_url": "https://azure-directory.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Beegdirectory",
+    "url": "https://beegdirectory.com",
+    "submit_url": "https://beegdirectory.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "BizToBiz",
+    "url": "https://biztobiz.org",
+    "submit_url": "https://biztobiz.org",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Blackandbluedirectory",
+    "url": "https://blackandbluedirectory.com",
+    "submit_url": "https://blackandbluedirectory.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Classifiedonlineads",
+    "url": "https://classifiedonlineads.net",
+    "submit_url": "https://classifiedonlineads.net",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Crunchbase",
+    "url": "https://www.crunchbase.com",
+    "submit_url": "https://www.crunchbase.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "CurlShip",
+    "url": "https://curlship.com",
+    "submit_url": "https://curlship.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "DevHunt",
+    "url": "https://devhunt.org",
+    "submit_url": "https://devhunt.org",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Directoryanalytic",
+    "url": "https://directoryanalytic.com",
+    "submit_url": "https://directoryanalytic.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Ecobluedirectory",
+    "url": "https://ecobluedirectory.com",
+    "submit_url": "https://ecobluedirectory.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Expansiondirectory",
+    "url": "https://expansiondirectory.com",
+    "submit_url": "https://expansiondirectory.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "F6S",
+    "url": "https://www.f6s.com",
+    "submit_url": "https://www.f6s.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Find Your SaaS",
+    "url": "https://findyoursaas.com",
+    "submit_url": "https://findyoursaas.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Free Weblink",
+    "url": "https://free-weblink.com",
+    "submit_url": "https://free-weblink.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Fruity Directory",
+    "url": "https://fruity-directory.com",
+    "submit_url": "https://fruity-directory.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Greenydirectory",
+    "url": "https://greenydirectory.com",
+    "submit_url": "https://greenydirectory.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Groovy Directory",
+    "url": "https://groovy-directory.com",
+    "submit_url": "https://groovy-directory.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Huludirectory",
+    "url": "https://huludirectory.com",
+    "submit_url": "https://huludirectory.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "HypeStat",
+    "url": "https://hypestat.com",
+    "submit_url": "https://hypestat.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Innmind",
+    "url": "https://innmind.com",
+    "submit_url": "https://innmind.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Interesting Dir",
+    "url": "https://interesting-dir.com",
+    "submit_url": "https://interesting-dir.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Jayde",
+    "url": "https://www.jayde.com",
+    "submit_url": "https://www.jayde.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Launch",
+    "url": "https://trylaunch.ai",
+    "submit_url": "https://trylaunch.ai",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Lemon Directory",
+    "url": "https://lemon-directory.com",
+    "submit_url": "https://lemon-directory.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "MeWebLink",
+    "url": "https://meweblink.com",
+    "submit_url": "https://meweblink.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "OBOHITO",
+    "url": "https://obohito.com",
+    "submit_url": "https://obohito.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Product Hunt",
+    "url": "https://www.producthunt.com",
+    "submit_url": "https://www.producthunt.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Prolink Directory",
+    "url": "https://prolink-directory.com",
+    "submit_url": "https://prolink-directory.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "RankInPublic",
+    "url": "https://rankinpublic.xyz",
+    "submit_url": "https://rankinpublic.xyz",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Reddit Directory",
+    "url": "https://reddit-directory.com",
+    "submit_url": "https://reddit-directory.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "SaaSaur",
+    "url": "https://saasaur.com",
+    "submit_url": "https://saasaur.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Searchdomainhere",
+    "url": "https://searchdomainhere.com",
+    "submit_url": "https://searchdomainhere.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "ShowMySites",
+    "url": "https://showmysites.com",
+    "submit_url": "https://showmysites.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Sitelike.org",
+    "url": "https://sitelike.org",
+    "submit_url": "https://sitelike.org",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Tech directory",
+    "url": "https://techdirectory.io",
+    "submit_url": "https://techdirectory.io",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Unique Listing",
+    "url": "https://unique-listing.com",
+    "submit_url": "https://unique-listing.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Viberank",
+    "url": "https://viberank.dev",
+    "submit_url": "https://viberank.dev",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Website Informer",
+    "url": "https://website.informer.com",
+    "submit_url": "https://website.informer.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Tested live listing confirmed in Dec 2026."
+  },
+  {
+    "name": "Dofollow.Tools",
+    "url": "https://dofollow.tools",
+    "submit_url": "https://dofollow.tools",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Badge Required",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "First Look",
+    "url": "https://firstlook.tools",
+    "submit_url": "https://firstlook.tools",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Badge Required",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Huzzler",
+    "url": "https://huzzler.so",
+    "submit_url": "https://huzzler.so",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Badge Required",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "justsimple",
+    "url": "https://justsimple.tools",
+    "submit_url": "https://justsimple.tools",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Badge Required",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "NewTool",
+    "url": "https://newtool.site",
+    "submit_url": "https://newtool.site",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Badge Required",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "ScrollLaunch",
+    "url": "https://scrolllaunch.com",
+    "submit_url": "https://scrolllaunch.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Badge Required",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "01Webdirectory",
+    "url": "https://01webdirectory.com",
+    "submit_url": "https://01webdirectory.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "9Sites.net",
+    "url": "https://9sites.net",
+    "submit_url": "https://9sites.net",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "A1",
+    "url": "https://a1.gallery",
+    "submit_url": "https://a1.gallery",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "A1WebDirectory.com",
+    "url": "https://a1webdirectory.com",
+    "submit_url": "https://a1webdirectory.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Active Search Results",
+    "url": "https://activesearchresults.com",
+    "submit_url": "https://activesearchresults.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "AI Library",
+    "url": "https://library.phygital.plus",
+    "submit_url": "https://library.phygital.plus",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "AI Tech Suite",
+    "url": "https://www.aitechsuite.com",
+    "submit_url": "https://www.aitechsuite.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Aig123",
+    "url": "https://aig123.com",
+    "submit_url": "https://aig123.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Ainav",
+    "url": "https://ainav.cn",
+    "submit_url": "https://ainav.cn",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Ainavhub",
+    "url": "https://ainavhub.com",
+    "submit_url": "https://ainavhub.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Antdirectory",
+    "url": "https://antdirectory.com",
+    "submit_url": "https://antdirectory.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "AppCritica",
+    "url": "https://www.appcritica.com",
+    "submit_url": "https://www.appcritica.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "apprater",
+    "url": "https://apprater.net",
+    "submit_url": "https://apprater.net",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Australiawebdirectory",
+    "url": "https://australiawebdirectory.net",
+    "submit_url": "https://australiawebdirectory.net",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Best Ai",
+    "url": "https://best-ai.org",
+    "submit_url": "https://best-ai.org",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "BestofAI",
+    "url": "https://bestofai.com",
+    "submit_url": "https://bestofai.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Britainbusinessdirectory",
+    "url": "https://britainbusinessdirectory.com",
+    "submit_url": "https://britainbusinessdirectory.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Businessseek",
+    "url": "https://businessseek.biz",
+    "submit_url": "https://businessseek.biz",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Canadawebdir",
+    "url": "https://canadawebdir.com",
+    "submit_url": "https://canadawebdir.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Cuspera",
+    "url": "https://cuspera.com",
+    "submit_url": "https://cuspera.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Dark",
+    "url": "https://dark.design",
+    "submit_url": "https://dark.design",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Directory Web Promotion",
+    "url": "https://promotebusinessdirectory.com",
+    "submit_url": "https://promotebusinessdirectory.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Directory-Free",
+    "url": "https://directory-free.com",
+    "submit_url": "https://directory-free.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Directorycritic",
+    "url": "https://directorycritic.com",
+    "submit_url": "https://directorycritic.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "DirectoryStar",
+    "url": "https://directorystar.com",
+    "submit_url": "https://directorystar.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Faith",
+    "url": "https://faith.tools",
+    "submit_url": "https://faith.tools",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Featuredtool",
+    "url": "https://featuredtool.com",
+    "submit_url": "https://featuredtool.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Footer",
+    "url": "https://footer.design",
+    "submit_url": "https://footer.design",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Foundr AI",
+    "url": "https://foundr.ai",
+    "submit_url": "https://foundr.ai",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Freelance Things",
+    "url": "https://freelancethings.co",
+    "submit_url": "https://freelancethings.co",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Freeprwebdirectory",
+    "url": "https://freeprwebdirectory.com",
+    "submit_url": "https://freeprwebdirectory.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Freewebsubmission",
+    "url": "https://freewebsubmission.com",
+    "submit_url": "https://freewebsubmission.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Gainweb",
+    "url": "https://gainweb.org",
+    "submit_url": "https://gainweb.org",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Getlatka",
+    "url": "https://getlatka.com",
+    "submit_url": "https://getlatka.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Gmawebdirectory",
+    "url": "https://gmawebdirectory.com",
+    "submit_url": "https://gmawebdirectory.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Godly",
+    "url": "https://godly.website",
+    "submit_url": "https://godly.website",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Highrankdirectory",
+    "url": "https://highrankdirectory.com",
+    "submit_url": "https://highrankdirectory.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Hitwebdirectory",
+    "url": "https://hitwebdirectory.com",
+    "submit_url": "https://hitwebdirectory.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Huntscreens",
+    "url": "https://huntscreens.com",
+    "submit_url": "https://huntscreens.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Infrabase",
+    "url": "https://infrabase.ai",
+    "submit_url": "https://infrabase.ai",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Insidr.ai",
+    "url": "https://insidr.ai",
+    "submit_url": "https://insidr.ai",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Inuidea",
+    "url": "https://inuidea.com",
+    "submit_url": "https://inuidea.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Lacreme",
+    "url": "https://lacreme.ai",
+    "submit_url": "https://lacreme.ai",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Launching Next",
+    "url": "https://launchingnext.com",
+    "submit_url": "https://launchingnext.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "launchllama",
+    "url": "https://launchllama.co",
+    "submit_url": "https://launchllama.co",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Launchpedia",
+    "url": "https://launchpedia.co",
+    "submit_url": "https://launchpedia.co",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "LaunchVibe",
+    "url": "https://www.launchvibe.app",
+    "submit_url": "https://www.launchvibe.app",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Link Centre",
+    "url": "https://www.linkcentre.com",
+    "submit_url": "https://www.linkcentre.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "LLM Relevance",
+    "url": "https://llmrelevance.com",
+    "submit_url": "https://llmrelevance.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Made with Bolt",
+    "url": "https://madewithbolt.com",
+    "submit_url": "https://madewithbolt.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Madewithreactjs",
+    "url": "https://madewithreactjs.com",
+    "submit_url": "https://madewithreactjs.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "ManyTools",
+    "url": "https://manytools.com",
+    "submit_url": "https://manytools.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Marketinginternetdirectory",
+    "url": "https://marketinginternetdirectory.com",
+    "submit_url": "https://marketinginternetdirectory.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Marketingwebdirectory",
+    "url": "https://marketingwebdirectory.com",
+    "submit_url": "https://marketingwebdirectory.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Niceoneilike",
+    "url": "https://niceoneilike.com",
+    "submit_url": "https://niceoneilike.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "nocodefinder",
+    "url": "https://nocodefinder.com",
+    "submit_url": "https://nocodefinder.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "OGimage Gallery",
+    "url": "https://ogimage.gallery",
+    "submit_url": "https://ogimage.gallery",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "PeerPush",
+    "url": "https://peerpush.net",
+    "submit_url": "https://peerpush.net",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Prolinkdirectory",
+    "url": "https://prolinkdirectory.com",
+    "submit_url": "https://prolinkdirectory.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Qualityinternetdirectory",
+    "url": "https://qualityinternetdirectory.com",
+    "submit_url": "https://qualityinternetdirectory.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "ReadySaaSGo",
+    "url": "https://readysaasgo.com",
+    "submit_url": "https://readysaasgo.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Resource.fyi",
+    "url": "https://resource.fyi",
+    "submit_url": "https://resource.fyi",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "ReviewAI",
+    "url": "https://reviewai.net",
+    "submit_url": "https://reviewai.net",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Saasframe",
+    "url": "https://saasframe.io",
+    "submit_url": "https://saasframe.io",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "SaaSHub",
+    "url": "https://www.saashub.com",
+    "submit_url": "https://www.saashub.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "SaaSPirate",
+    "url": "https://saaspirate.com",
+    "submit_url": "https://saaspirate.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Scout Forge",
+    "url": "https://scoutforge.net",
+    "submit_url": "https://scoutforge.net",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Scrappy Startups",
+    "url": "https://scrappystartups.com",
+    "submit_url": "https://scrappystartups.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "SelectSoftwareReviews",
+    "url": "https://www.selectsoftwarereviews.com",
+    "submit_url": "https://www.selectsoftwarereviews.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Seooptimizationdirectory",
+    "url": "https://seooptimizationdirectory.com",
+    "submit_url": "https://seooptimizationdirectory.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "shipstry",
+    "url": "https://shipstry.com",
+    "submit_url": "https://shipstry.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Site Promotion Directory",
+    "url": "https://sitepromotiondirectory.com",
+    "submit_url": "https://sitepromotiondirectory.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Sitesee",
+    "url": "https://sitesee.co",
+    "submit_url": "https://sitesee.co",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Slashdot",
+    "url": "https://slashdot.org/software/",
+    "submit_url": "https://slashdot.org/software/",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Somuch",
+    "url": "https://somuch.com",
+    "submit_url": "https://somuch.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Sprout24",
+    "url": "https://sprout24.com",
+    "submit_url": "https://sprout24.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Startup Stash",
+    "url": "https://startupstash.com",
+    "submit_url": "https://startupstash.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "SubmissionWebDirectory",
+    "url": "https://submissionwebdirectory.com",
+    "submit_url": "https://submissionwebdirectory.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Tech Pluto",
+    "url": "https://techpluto.com",
+    "submit_url": "https://techpluto.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "TechAppAdvisor",
+    "url": "https://techappadvisor.com",
+    "submit_url": "https://techappadvisor.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Techendo",
+    "url": "https://techendo.com",
+    "submit_url": "https://techendo.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Tiny Launch",
+    "url": "https://tinylaun.ch",
+    "submit_url": "https://tinylaun.ch",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "ToolsForHumans.ai",
+    "url": "https://toolsforhumans.ai",
+    "submit_url": "https://toolsforhumans.ai",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "TOOOLS.design",
+    "url": "https://toools.design",
+    "submit_url": "https://toools.design",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Topbestalternatives",
+    "url": "https://topbestalternatives.com",
+    "submit_url": "https://topbestalternatives.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Tracxn",
+    "url": "https://tracxn.com",
+    "submit_url": "https://tracxn.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Trusted Reviews",
+    "url": "https://trustedrevie.ws",
+    "submit_url": "https://trustedrevie.ws",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Unita",
+    "url": "https://unita.co",
+    "submit_url": "https://unita.co",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Unmatched Style",
+    "url": "https://unmatchedstyle.com",
+    "submit_url": "https://unmatchedstyle.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Usawebsitesdirectory",
+    "url": "https://usawebsitesdirectory.com",
+    "submit_url": "https://usawebsitesdirectory.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "UX Design Weekly",
+    "url": "https://uxdesignweekly.com",
+    "submit_url": "https://uxdesignweekly.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Vcstack",
+    "url": "https://www.vcstack.io",
+    "submit_url": "https://www.vcstack.io",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Web Design Inspiration",
+    "url": "https://webdesign-inspiration.com",
+    "submit_url": "https://webdesign-inspiration.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Websquash",
+    "url": "https://websquash.com",
+    "submit_url": "https://websquash.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "WeekHack",
+    "url": "https://weekhack.com",
+    "submit_url": "https://weekhack.com",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "What Launched Today",
+    "url": "https://whatlaunched.today",
+    "submit_url": "https://whatlaunched.today",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  },
+  {
+    "name": "Wtai",
+    "url": "https://wtai.cc",
+    "submit_url": "https://wtai.cc",
+    "category": "AI / SaaS / Web Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Working Submission",
+    "notes": "Working submission flow verified in Dec 2026 (in review queue)."
+  }
+]
