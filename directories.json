@@ -890,6 +890,16 @@
     "notes": "Tested live listing confirmed in Dec 2026."
   },
   {
+    "name": "ListYour.app",
+    "url": "https://listyour.app/",
+    "submit_url": "https://listyour.app/connect",
+    "category": "App Directory",
+    "submission_type": "Direct Submit",
+    "dr": null,
+    "status": "Verified Live",
+    "notes": "Verified-revenue leaderboard, acquisition marketplace, and launch directory for indie apps (iOS, Android, macOS, Web, Desktop). Free listing tier available."
+  },
+  {
     "name": "MeWebLink",
     "url": "https://meweblink.com",
     "submit_url": "https://meweblink.com",
