@@ -1,13 +1,13 @@
 # Awesome AI & SaaS Directories (2026 Verified List)
 
-> **206 curated & real-world tested AI tools, SaaS, and startup directories** to launch your product, build SEO/GEO visibility, and get indexed by AI search engines. Includes machine-readable [`directories.json`](./directories.json) and [`directories.csv`](./directories.csv) for AI agents and automation workflows.
+> **207 curated & real-world tested AI tools, SaaS, and startup directories** to launch your product, build SEO/GEO visibility, and get indexed by AI search engines. Includes machine-readable [`directories.json`](./directories.json) and [`directories.csv`](./directories.csv) for AI agents and automation workflows.
 
 Maintained by **[AI Jet (aijet.cc)](https://aijet.cc)**, **[DTCify (dtcify.com)](https://dtcify.com)**, and **[Greatooly (greatooly.com)](https://greatooly.com)** — Submit your AI tool at **[aijet.cc/submit](https://aijet.cc/submit)** (DR 59), your DTC brand/ecommerce tool at **[dtcify.com/submit](https://dtcify.com/submit)**, or your everyday app at **[greatooly.com/submit](https://greatooly.com/submit)**.
 
 ## Contents
 
 - [Top Featured AI & SaaS Directories (23)](#top-featured-ai--saas-directories)
-- [Real-World Verified Live Listings (80)](#real-world-verified-live-listings)
+- [Real-World Verified Live Listings (81)](#real-world-verified-live-listings)
 - [Real-World Verified Working Submissions (103)](#real-world-verified-working-submissions)
 - [Machine-Readable Datasets (JSON & CSV)](#machine-readable-datasets-json--csv)
 - [Contributing](#contributing)
@@ -42,7 +42,7 @@ Maintained by **[AI Jet (aijet.cc)](https://aijet.cc)**, **[DTCify (dtcify.com)]
 
 ## Real-World Verified Live Listings
 
-All **80 directories** below were real-world tested and confirmed to publish live listings (verified December 2026):
+All **81 directories** below were real-world tested and confirmed to publish live listings (verified December 2026):
 - **Badge Required**: Free listing requires placing the directory's badge/backlink on your site.
 - **Direct Submit**: Standard direct submission/review flow without mandatory badge placement.
 
@@ -114,20 +114,21 @@ All **80 directories** below were real-world tested and confirmed to publish liv
 | 64 | Jayde | https://www.jayde.com | Direct Submit | Verified Live |
 | 65 | Launch | https://trylaunch.ai | Direct Submit | Verified Live |
 | 66 | Lemon Directory | https://lemon-directory.com | Direct Submit | Verified Live |
-| 67 | MeWebLink | https://meweblink.com | Direct Submit | Verified Live |
-| 68 | OBOHITO | https://obohito.com | Direct Submit | Verified Live |
-| 69 | Product Hunt | https://www.producthunt.com | Direct Submit | Verified Live |
-| 70 | Prolink Directory | https://prolink-directory.com | Direct Submit | Verified Live |
-| 71 | RankInPublic | https://rankinpublic.xyz | Direct Submit | Verified Live |
-| 72 | Reddit Directory | https://reddit-directory.com | Direct Submit | Verified Live |
-| 73 | SaaSaur | https://saasaur.com | Direct Submit | Verified Live |
-| 74 | Searchdomainhere | https://searchdomainhere.com | Direct Submit | Verified Live |
-| 75 | ShowMySites | https://showmysites.com | Direct Submit | Verified Live |
-| 76 | Sitelike.org | https://sitelike.org | Direct Submit | Verified Live |
-| 77 | Tech directory | https://techdirectory.io | Direct Submit | Verified Live |
-| 78 | Unique Listing | https://unique-listing.com | Direct Submit | Verified Live |
-| 79 | Viberank | https://viberank.dev | Direct Submit | Verified Live |
-| 80 | Website Informer | https://website.informer.com | Direct Submit | Verified Live |
+| 67 | ListYour.app | https://listyour.app/ | Direct Submit | Verified Live |
+| 68 | MeWebLink | https://meweblink.com | Direct Submit | Verified Live |
+| 69 | OBOHITO | https://obohito.com | Direct Submit | Verified Live |
+| 70 | Product Hunt | https://www.producthunt.com | Direct Submit | Verified Live |
+| 71 | Prolink Directory | https://prolink-directory.com | Direct Submit | Verified Live |
+| 72 | RankInPublic | https://rankinpublic.xyz | Direct Submit | Verified Live |
+| 73 | Reddit Directory | https://reddit-directory.com | Direct Submit | Verified Live |
+| 74 | SaaSaur | https://saasaur.com | Direct Submit | Verified Live |
+| 75 | Searchdomainhere | https://searchdomainhere.com | Direct Submit | Verified Live |
+| 76 | ShowMySites | https://showmysites.com | Direct Submit | Verified Live |
+| 77 | Sitelike.org | https://sitelike.org | Direct Submit | Verified Live |
+| 78 | Tech directory | https://techdirectory.io | Direct Submit | Verified Live |
+| 79 | Unique Listing | https://unique-listing.com | Direct Submit | Verified Live |
+| 80 | Viberank | https://viberank.dev | Direct Submit | Verified Live |
+| 81 | Website Informer | https://website.informer.com | Direct Submit | Verified Live |
 
 ## Real-World Verified Working Submissions
 
