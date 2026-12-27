@@ -210,6 +210,16 @@
     "notes": "Open product launch board for startups and AI tools."
   },
   {
+    "name": "CodeTrendy",
+    "url": "https://codetrendy.com",
+    "submit_url": "https://codetrendy.com/submit",
+    "category": "Startup Directory",
+    "submission_type": "Badge / Paid",
+    "dr": null,
+    "status": "Live",
+    "notes": "Directory where builders list and discover new startups, dev tools and online products."
+  },
+  {
     "name": "AI Tool Trek",
     "url": "https://aitooltrek.com",
     "submit_url": "https://aitooltrek.com/submit",

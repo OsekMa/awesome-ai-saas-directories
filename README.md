@@ -1,12 +1,12 @@
 # Awesome AI & SaaS Directories (2026 Verified List)
 
-> **206 curated & real-world tested AI tools, SaaS, and startup directories** to launch your product, build SEO/GEO visibility, and get indexed by AI search engines. Includes machine-readable [`directories.json`](./directories.json) and [`directories.csv`](./directories.csv) for AI agents and automation workflows.
+> **207 curated & real-world tested AI tools, SaaS, and startup directories** to launch your product, build SEO/GEO visibility, and get indexed by AI search engines. Includes machine-readable [`directories.json`](./directories.json) and [`directories.csv`](./directories.csv) for AI agents and automation workflows.
 
 Maintained by **[AI Jet (aijet.cc)](https://aijet.cc)**, **[DTCify (dtcify.com)](https://dtcify.com)**, and **[Greatooly (greatooly.com)](https://greatooly.com)** — Submit your AI tool at **[aijet.cc/submit](https://aijet.cc/submit)** (DR 59), your DTC brand/ecommerce tool at **[dtcify.com/submit](https://dtcify.com/submit)**, or your everyday app at **[greatooly.com/submit](https://greatooly.com/submit)**.
 
 ## Contents
 
-- [Top Featured AI & SaaS Directories (23)](#top-featured-ai--saas-directories)
+- [Top Featured AI & SaaS Directories (24)](#top-featured-ai--saas-directories)
 - [Real-World Verified Live Listings (80)](#real-world-verified-live-listings)
 - [Real-World Verified Working Submissions (103)](#real-world-verified-working-submissions)
 - [Machine-Readable Datasets (JSON & CSV)](#machine-readable-datasets-json--csv)
@@ -37,6 +37,7 @@ Maintained by **[AI Jet (aijet.cc)](https://aijet.cc)**, **[DTCify (dtcify.com)]
 | **[Uneed](https://www.uneed.best)** | [Submit](https://www.uneed.best/submit-a-tool) | Launch Platform | Free / Paid | 64 | Daily tech and AI product launch board. |
 | **[MicroLaunch](https://microlaunch.net)** | [Submit](https://microlaunch.net/submit) | Launch Platform | Free / Paid | 55 | Indie maker and SaaS product launch platform. |
 | **[OpenHunts](https://openhunts.com)** | [Submit](https://openhunts.com/submit) | Launch Platform | Free / Paid | 48 | Open product launch board for startups and AI tools. |
+| **[CodeTrendy](https://codetrendy.com)** | [Submit](https://codetrendy.com/submit) | Startup Directory | Badge / Paid | - | Directory where builders list and discover new startups, dev tools and online products. |
 | **[AI Tool Trek](https://aitooltrek.com)** | [Submit](https://aitooltrek.com/submit) | AI Directory | Free / Paid | 54 | Curated list of AI tools and AI news. |
 | **[Based Tools](https://www.basedtools.ai)** | [Submit](https://www.basedtools.ai/submit) | AI Directory | Free / Paid | 46 | Curated AI tools directory for builders. |
 
