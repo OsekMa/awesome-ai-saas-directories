@@ -31,6 +31,7 @@ Maintained by **[AI Jet (aijet.cc)](https://aijet.cc)**, **[DTCify (dtcify.com)]
 | **[SaaS AI Tools](https://saasaitools.com)** | [Submit](https://saasaitools.com/submit/) | AI Directory | Free / Paid | 57 | Directory focused on generative AI and SaaS products. |
 | **[Supertools](https://supertools.therundown.ai)** | [Submit](https://www.therundown.ai/submit) | AI Directory | Free | 70 | The Rundown AI's curated tool directory. |
 | **[AlternativeTo](https://alternativeto.net)** | [Submit](https://alternativeto.net/manage-apps/add-application/) | Software Directory | Free | 81 | Crowdsourced software and AI tool alternatives platform. |
+| **[Altworthy](https://altworthy.com)** | [Submit](https://altworthy.com/submit) | Software Directory | Free / Direct Submit | - | Compares software that no tech giant owns. Requires domain control and review. |
 | **[G2](https://www.g2.com)** | [Submit](https://sell.g2.com/create-a-profile) | Review Platform | Free | 91 | Leading B2B software and AI reviews marketplace. |
 | **[Capterra](https://www.capterra.com)** | [Submit](https://www.capterra.com/vendors/sign-up) | Review Platform | Free | 92 | Major software comparison and user reviews platform. |
 | **[BetaList](https://betalist.com)** | [Submit](https://betalist.com/submit) | Launch Platform | Free / Paid | 75 | Early-stage startup and AI product launch community. |
